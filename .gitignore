@@ -5,14 +5,11 @@
 *.ear
 
 # Allure
-allure-report/
 allure-results/
-.allure/
 
 # IDE
 .idea/
 *.iml
-.vscode/
 *.DS_Store
 
 # Logs
