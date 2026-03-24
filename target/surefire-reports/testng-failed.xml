@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [Cart-Checkout-Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.yourcompany.framework.listeners.AllureListener"/>
+    <listener class-name="com.yourcompany.framework.listeners.TestNGListener"/>
+  </listeners>
+  <test thread-count="2" parallel="methods" name="Chromium - Cart and Checkout Tests(failed)" verbose="0">
+    <parameter name="browser" value="chromium"/>
+    <classes>
+      <class name="com.yourcompany.framework.tests.CartTest">
+        <methods>
+          <include name="testAddItemToCart"/>
+          <include name="loginAndGoToHome"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.yourcompany.framework.tests.CartTest -->
+    </classes>
+  </test> <!-- Chromium - Cart and Checkout Tests(failed) -->
+</suite> <!-- Failed suite [Cart-Checkout-Suite] -->

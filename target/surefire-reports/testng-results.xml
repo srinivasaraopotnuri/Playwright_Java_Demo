@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="15" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-24T10:19:14 IST" name="Cart-Checkout-Suite" finished-at="2026-03-24T10:19:32 IST" duration-ms="18508">
+    <groups>
+    </groups>
+    <test started-at="2026-03-24T10:19:14 IST" name="Chromium - Cart and Checkout Tests" finished-at="2026-03-24T10:19:32 IST" duration-ms="18508">
+      <class name="com.yourcompany.framework.tests.CheckoutTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:14 IST" name="setUp" finished-at="2026-03-24T10:19:20 IST" duration-ms="6163" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testBackHomeAfterOrder()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:20 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:21 IST" duration-ms="715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testBackHomeAfterOrder()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:21 IST" name="testBackHomeAfterOrder" description="Back Home button should return to products after order" finished-at="2026-03-24T10:19:21 IST" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBackHomeAfterOrder -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:21 IST" name="tearDown" finished-at="2026-03-24T10:19:21 IST" duration-ms="96" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBackHomeAfterOrder status=SUCCESS method=CheckoutTest.testBackHomeAfterOrder()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:21 IST" name="setUp" finished-at="2026-03-24T10:19:22 IST" duration-ms="582" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testCancelOnCheckoutInfoReturnsToCart()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:22 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:23 IST" duration-ms="887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testCancelOnCheckoutInfoReturnsToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:23 IST" name="testCancelOnCheckoutInfoReturnsToCart" description="Cancel on Checkout Info should return to cart" finished-at="2026-03-24T10:19:23 IST" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCancelOnCheckoutInfoReturnsToCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:23 IST" name="tearDown" finished-at="2026-03-24T10:19:23 IST" duration-ms="73" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCancelOnCheckoutInfoReturnsToCart status=SUCCESS method=CheckoutTest.testCancelOnCheckoutInfoReturnsToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:23 IST" name="setUp" finished-at="2026-03-24T10:19:24 IST" duration-ms="574" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testCancelOnOverviewReturnsToHome()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:24 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:24 IST" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testCancelOnOverviewReturnsToHome()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:24 IST" name="testCancelOnOverviewReturnsToHome" description="Cancel on Overview should return to products page" finished-at="2026-03-24T10:19:24 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCancelOnOverviewReturnsToHome -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:24 IST" name="tearDown" finished-at="2026-03-24T10:19:24 IST" duration-ms="76" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCancelOnOverviewReturnsToHome status=SUCCESS method=CheckoutTest.testCancelOnOverviewReturnsToHome()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:24 IST" name="setUp" finished-at="2026-03-24T10:19:25 IST" duration-ms="620" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testCheckoutInfoPageLoads()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:25 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:26 IST" duration-ms="634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testCheckoutInfoPageLoads()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:26 IST" name="testCheckoutInfoPageLoads" description="Checkout Info page should load after clicking Checkout" finished-at="2026-03-24T10:19:26 IST" duration-ms="54" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutInfoPageLoads -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:26 IST" name="tearDown" finished-at="2026-03-24T10:19:26 IST" duration-ms="109" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCheckoutInfoPageLoads status=SUCCESS method=CheckoutTest.testCheckoutInfoPageLoads()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:26 IST" name="setUp" finished-at="2026-03-24T10:19:26 IST" duration-ms="557" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testCheckoutOverviewLoads()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:26 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:27 IST" duration-ms="642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testCheckoutOverviewLoads()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:27 IST" name="testCheckoutOverviewLoads" description="Checkout Overview page should show order summary" finished-at="2026-03-24T10:19:27 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutOverviewLoads -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:27 IST" name="tearDown" finished-at="2026-03-24T10:19:27 IST" duration-ms="99" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCheckoutOverviewLoads status=SUCCESS method=CheckoutTest.testCheckoutOverviewLoads()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:27 IST" name="setUp" finished-at="2026-03-24T10:19:28 IST" duration-ms="544" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testCompleteCheckoutShowsConfirmation()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:28 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:28 IST" duration-ms="598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testCompleteCheckoutShowsConfirmation()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:28 IST" name="testCompleteCheckoutShowsConfirmation" description="Completing checkout should show the order confirmation" finished-at="2026-03-24T10:19:29 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompleteCheckoutShowsConfirmation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:29 IST" name="tearDown" finished-at="2026-03-24T10:19:29 IST" duration-ms="68" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCompleteCheckoutShowsConfirmation status=SUCCESS method=CheckoutTest.testCompleteCheckoutShowsConfirmation()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:29 IST" name="setUp" finished-at="2026-03-24T10:19:29 IST" duration-ms="480" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testConfirmationImageVisible()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:29 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:30 IST" duration-ms="562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testConfirmationImageVisible()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:30 IST" name="testConfirmationImageVisible" description="Confirmation image should be visible after order placement" finished-at="2026-03-24T10:19:30 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmationImageVisible -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:30 IST" name="tearDown" finished-at="2026-03-24T10:19:30 IST" duration-ms="81" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testConfirmationImageVisible status=SUCCESS method=CheckoutTest.testConfirmationImageVisible()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:30 IST" name="setUp" finished-at="2026-03-24T10:19:30 IST" duration-ms="484" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testEmptyCheckoutInfoShowsError()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:30 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:31 IST" duration-ms="688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testEmptyCheckoutInfoShowsError()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:31 IST" name="testEmptyCheckoutInfoShowsError" description="Empty info form submission should show a validation error" finished-at="2026-03-24T10:19:31 IST" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCheckoutInfoShowsError -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:31 IST" name="tearDown" finished-at="2026-03-24T10:19:31 IST" duration-ms="62" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyCheckoutInfoShowsError status=SUCCESS method=CheckoutTest.testEmptyCheckoutInfoShowsError()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:31 IST" name="setUp" finished-at="2026-03-24T10:19:32 IST" duration-ms="445" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CheckoutTest.testOrderTotalsAreDisplayed()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:32 IST" name="loginAndAddItemToCart" finished-at="2026-03-24T10:19:32 IST" duration-ms="602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddItemToCart -->
+        <test-method signature="testOrderTotalsAreDisplayed()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:32 IST" name="testOrderTotalsAreDisplayed" description="Order total should include item subtotal and tax" finished-at="2026-03-24T10:19:32 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOrderTotalsAreDisplayed -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d]" started-at="2026-03-24T10:19:32 IST" name="tearDown" finished-at="2026-03-24T10:19:32 IST" duration-ms="50" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOrderTotalsAreDisplayed status=SUCCESS method=CheckoutTest.testOrderTotalsAreDisplayed()[pri:0, instance:com.yourcompany.framework.tests.CheckoutTest@4317850d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.yourcompany.framework.tests.CheckoutTest -->
+      <class name="com.yourcompany.framework.tests.CartTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:14 IST" name="setUp" finished-at="2026-03-24T10:19:20 IST" duration-ms="6162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CartTest.testAddItemToCart()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToHome()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:20 IST" name="loginAndGoToHome" finished-at="2026-03-24T10:19:21 IST" duration-ms="633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToHome -->
+        <test-method signature="testAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:21 IST" name="testAddItemToCart" description="Adding an item should increment the cart badge" finished-at="2026-03-24T10:19:21 IST" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddItemToCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:21 IST" name="tearDown" finished-at="2026-03-24T10:19:21 IST" duration-ms="64" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAddItemToCart status=SUCCESS method=CartTest.testAddItemToCart()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:21 IST" name="setUp" finished-at="2026-03-24T10:19:22 IST" duration-ms="555" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CartTest.testCartIsEmptyByDefault()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToHome()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:22 IST" name="loginAndGoToHome" finished-at="2026-03-24T10:19:22 IST" duration-ms="823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToHome -->
+        <test-method signature="testCartIsEmptyByDefault()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:22 IST" name="testCartIsEmptyByDefault" description="Cart should be empty before any item is added" finished-at="2026-03-24T10:19:22 IST" duration-ms="39" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartIsEmptyByDefault -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:22 IST" name="tearDown" finished-at="2026-03-24T10:19:23 IST" duration-ms="68" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCartIsEmptyByDefault status=SUCCESS method=CartTest.testCartIsEmptyByDefault()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:23 IST" name="setUp" finished-at="2026-03-24T10:19:23 IST" duration-ms="629" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CartTest.testCartItemPrice()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToHome()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:23 IST" name="loginAndGoToHome" finished-at="2026-03-24T10:19:24 IST" duration-ms="562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToHome -->
+        <test-method signature="testCartItemPrice()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:24 IST" name="testCartItemPrice" description="Cart should show item price" finished-at="2026-03-24T10:19:24 IST" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartItemPrice -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:24 IST" name="tearDown" finished-at="2026-03-24T10:19:24 IST" duration-ms="55" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCartItemPrice status=SUCCESS method=CartTest.testCartItemPrice()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:24 IST" name="setUp" finished-at="2026-03-24T10:19:24 IST" duration-ms="580" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CartTest.testCartShowsAddedItem()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToHome()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:24 IST" name="loginAndGoToHome" finished-at="2026-03-24T10:19:25 IST" duration-ms="560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToHome -->
+        <test-method signature="testCartShowsAddedItem()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:25 IST" name="testCartShowsAddedItem" description="Cart page should show the added item" finished-at="2026-03-24T10:19:25 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartShowsAddedItem -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:25 IST" name="tearDown" finished-at="2026-03-24T10:19:25 IST" duration-ms="80" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCartShowsAddedItem status=SUCCESS method=CartTest.testCartShowsAddedItem()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:25 IST" name="setUp" finished-at="2026-03-24T10:19:26 IST" duration-ms="598" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CartTest.testContinueShoppingNavigation()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToHome()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:26 IST" name="loginAndGoToHome" finished-at="2026-03-24T10:19:26 IST" duration-ms="590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToHome -->
+        <test-method signature="testContinueShoppingNavigation()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:26 IST" name="testContinueShoppingNavigation" description="Continue Shopping should return to the products page" finished-at="2026-03-24T10:19:26 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContinueShoppingNavigation -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:26 IST" name="tearDown" finished-at="2026-03-24T10:19:27 IST" duration-ms="69" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testContinueShoppingNavigation status=SUCCESS method=CartTest.testContinueShoppingNavigation()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method,org.testng.ITestContext)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:27 IST" name="setUp" finished-at="2026-03-24T10:19:27 IST" duration-ms="634" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.yourcompany.framework.tests.CartTest.testRemoveItemFromCart()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@4f8d86e4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToHome()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:27 IST" name="loginAndGoToHome" finished-at="2026-03-24T10:19:28 IST" duration-ms="527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToHome -->
+        <test-method signature="testRemoveItemFromCart()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:28 IST" name="testRemoveItemFromCart" description="Removing an item from the cart should empty it" finished-at="2026-03-24T10:19:28 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRemoveItemFromCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e]" started-at="2026-03-24T10:19:28 IST" name="tearDown" finished-at="2026-03-24T10:19:28 IST" duration-ms="77" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testRemoveItemFromCart status=SUCCESS method=CartTest.testRemoveItemFromCart()[pri:0, instance:com.yourcompany.framework.tests.CartTest@7b66322e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.yourcompany.framework.tests.CartTest -->
+    </test> <!-- Chromium - Cart and Checkout Tests -->
+  </suite> <!-- Cart-Checkout-Suite -->
+</testng-results>

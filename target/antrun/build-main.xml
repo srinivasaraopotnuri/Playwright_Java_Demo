@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <delete quiet="true" dir="C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework\target/allure-results" />
+    <echo message="[Before Suite] Cleaned target/allure-results" />
+  </target>
+</project>

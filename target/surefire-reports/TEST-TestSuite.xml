@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="20.225" tests="15" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework\target\test-classes;C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework\target\classes;C:\Users\vamc0\.m2\repository\com\microsoft\playwright\playwright\1.49.0\playwright-1.49.0.jar;C:\Users\vamc0\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\vamc0\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\vamc0\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\vamc0\.m2\repository\com\microsoft\playwright\driver\1.49.0\driver-1.49.0.jar;C:\Users\vamc0\.m2\repository\com\microsoft\playwright\driver-bundle\1.49.0\driver-bundle-1.49.0.jar;C:\Users\vamc0\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\vamc0\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\vamc0\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\vamc0\.m2\repository\io\qameta\allure\allure-testng\2.29.0\allure-testng-2.29.0.jar;C:\Users\vamc0\.m2\repository\io\qameta\allure\allure-java-commons\2.29.0\allure-java-commons-2.29.0.jar;C:\Users\vamc0\.m2\repository\io\qameta\allure\allure-model\2.29.0\allure-model-2.29.0.jar;C:\Users\vamc0\.m2\repository\io\qameta\allure\allure-test-filter\2.29.0\allure-test-filter-2.29.0.jar;C:\Users\vamc0\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\vamc0\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\vamc0\.m2\repository\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;C:\Users\vamc0\.m2\repository\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="suiteXmlFile" value="src/test/resources/testng-cart-checkout.xml"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\vamc0\AppData\Local\Temp\surefire10060534449848434666\surefirebooter-20260324101912184_3.jar C:\Users\vamc0\AppData\Local\Temp\surefire10060534449848434666 2026-03-24T10-19-12_085-jvmRun1 surefire-20260324101912184_1tmp surefire_0-20260324101912184_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework\target\test-classes;C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework\target\classes;C:\Users\vamc0\.m2\repository\com\microsoft\playwright\playwright\1.49.0\playwright-1.49.0.jar;C:\Users\vamc0\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\vamc0\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\vamc0\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\vamc0\.m2\repository\com\microsoft\playwright\driver\1.49.0\driver-1.49.0.jar;C:\Users\vamc0\.m2\repository\com\microsoft\playwright\driver-bundle\1.49.0\driver-bundle-1.49.0.jar;C:\Users\vamc0\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\vamc0\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\vamc0\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\vamc0\.m2\repository\io\qameta\allure\allure-testng\2.29.0\allure-testng-2.29.0.jar;C:\Users\vamc0\.m2\repository\io\qameta\allure\allure-java-commons\2.29.0\allure-java-commons-2.29.0.jar;C:\Users\vamc0\.m2\repository\io\qameta\allure\allure-model\2.29.0\allure-model-2.29.0.jar;C:\Users\vamc0\.m2\repository\io\qameta\allure\allure-test-filter\2.29.0\allure-test-filter-2.29.0.jar;C:\Users\vamc0\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\vamc0\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\vamc0\.m2\repository\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar;C:\Users\vamc0\.m2\repository\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar;"/>
+    <property name="allure.results.directory" value="C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework\target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\vamc0"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\vamc0\AppData\Local\Temp\surefire10060534449848434666\surefirebooter-20260324101912184_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.15+9-LTS-241"/>
+    <property name="user.name" value="vamc0"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="browser" value="chromium"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\vamc0\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\vamc0\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.15"/>
+    <property name="user.dir" value="C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="headless" value="true"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-17\bin;C:\Users\vamc0\maven\apache-maven-3.9.9\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\vamc0\bin;C:\Python314\Scripts;C:\Users\vamc0\AppData\Local\Programs\Microsoft VS Code;C:\Python314\Scripts;C:\Python314;C:\Program Files\Java\jdk-17\bin;C:\Program Files\nodejs;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Windows\System32;C:\Users\vamc0\AppData\Local\Microsoft\WindowsApps;C:\Users\vamc0\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\vamc0\AppData\Local\Programs\Antigravity\bin;C:\Users\vamc0\AppData\Local\Programs\Ollama;C:\Users\vamc0\AppData\Roaming\npm;C:\Program Files\Git\usr\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.15+9-LTS-241"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="testAddItemToCart" classname="com.yourcompany.framework.tests.CartTest" time="0.011">
+    <system-out><![CDATA[10:19:14.262 [main] INFO  c.y.framework.config.ConfigReader        - Configuration loaded from 'config.properties'
+10:19:14.400 [main] INFO  c.y.framework.listeners.TestNGListener   - ══════════════════════════════════════════════════════════
+10:19:14.401 [main] INFO  c.y.framework.listeners.TestNGListener   -   SUITE STARTING  ▶  Cart-Checkout-Suite
+10:19:14.401 [main] INFO  c.y.framework.listeners.TestNGListener   - ══════════════════════════════════════════════════════════
+10:19:14.412 [main] INFO  c.y.framework.listeners.TestNGListener   - ── Context started : Chromium - Cart and Checkout Tests ──
+10:19:14.509 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testAddItemToCart' | browser=chromium | headless=true | slowMo=0ms
+10:19:14.509 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testBackHomeAfterOrder' | browser=chromium | headless=true | slowMo=0ms
+10:19:20.444 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:20.459 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:20.782 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:20.782 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:21.222 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:21.234 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:21.278 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:21.279 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:21.279 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:21.280 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:21.281 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:21.281 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:21.301 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:21.301 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:21.312 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:21.312 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:21.400 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:21.402 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:21.451 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:21.451 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:21.457 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testAddItemToCart
+10:19:21.457 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CartTest.testAddItemToCart]
+10:19:21.481 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Checking visibility of: .shopping_cart_badge
+10:19:21.485 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Getting text from: .shopping_cart_badge
+10:19:21.488 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:21.495 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testBackHomeAfterOrder
+10:19:21.495 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testBackHomeAfterOrder]
+10:19:21.495 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:21.496 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:21.496 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (81 ms)  testAddItemToCart
+10:19:21.496 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testAddItemToCart
+]]></system-out>
+  </testcase>
+  <testcase name="testCartIsEmptyByDefault" classname="com.yourcompany.framework.tests.CartTest" time="0.041">
+    <system-out><![CDATA[10:19:21.709 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testBackHomeAfterOrder
+10:19:21.712 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:21.719 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:21.794 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:21.804 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:21.806 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testCancelOnCheckoutInfoReturnsToCart' | browser=chromium | headless=true | slowMo=0ms
+10:19:22.028 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:22.128 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:22.297 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:22.390 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:22.804 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:22.831 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:22.831 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:22.831 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:22.847 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:22.856 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:22.944 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:22.953 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testCartIsEmptyByDefault
+10:19:22.953 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CartTest.testCartIsEmptyByDefault]
+10:19:22.953 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:22.953 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:22.984 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.CartPage   - Checking visibility of: [data-test='title']
+10:19:22.986 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.CartPage   - Getting text from: [data-test='title']
+10:19:22.991 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (39 ms)  testCartIsEmptyByDefault
+10:19:22.991 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testCartIsEmptyByDefault
+]]></system-out>
+  </testcase>
+  <testcase name="testCartItemPrice" classname="com.yourcompany.framework.tests.CartTest" time="0.083">
+    <system-out><![CDATA[10:19:23.359 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testCancelOnCheckoutInfoReturnsToCart
+10:19:23.362 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:23.367 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:23.422 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:23.431 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:23.433 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testCancelOnOverviewReturnsToHome' | browser=chromium | headless=true | slowMo=0ms
+10:19:23.593 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:23.694 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:23.917 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:24.008 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:24.112 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:24.138 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:24.139 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:24.139 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:24.156 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:24.166 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:24.251 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:24.260 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testCartItemPrice
+10:19:24.260 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CartTest.testCartItemPrice]
+10:19:24.300 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:24.300 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:24.339 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (82 ms)  testCartItemPrice
+10:19:24.339 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testCartItemPrice
+]]></system-out>
+  </testcase>
+  <testcase name="testCartShowsAddedItem" classname="com.yourcompany.framework.tests.CartTest" time="0.091">
+    <system-out><![CDATA[10:19:24.774 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testCancelOnOverviewReturnsToHome
+10:19:24.779 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:24.785 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:24.839 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:24.849 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:24.852 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testCheckoutInfoPageLoads' | browser=chromium | headless=true | slowMo=0ms
+10:19:24.890 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:24.979 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:25.368 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:25.388 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:25.423 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:25.424 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:25.424 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:25.444 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:25.459 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:25.473 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:25.532 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:25.543 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testCartShowsAddedItem
+10:19:25.543 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CartTest.testCartShowsAddedItem]
+10:19:25.581 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:25.581 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:25.619 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.CartPage   - Checking visibility of: [data-test='title']
+10:19:25.621 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.CartPage   - Getting text from: [data-test='title']
+10:19:25.630 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (90 ms)  testCartShowsAddedItem
+10:19:25.631 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testCartShowsAddedItem
+]]></system-out>
+  </testcase>
+  <testcase name="testContinueShoppingNavigation" classname="com.yourcompany.framework.tests.CartTest" time="0.087">
+    <system-out><![CDATA[10:19:26.165 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testCheckoutInfoPageLoads
+10:19:26.169 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:26.174 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:26.211 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:26.259 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:26.272 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:26.276 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testCheckoutOverviewLoads' | browser=chromium | headless=true | slowMo=0ms
+10:19:26.316 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:26.724 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:26.736 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:26.761 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:26.762 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:26.762 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:26.783 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:26.800 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:26.835 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:26.899 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:26.909 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testContinueShoppingNavigation
+10:19:26.910 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CartTest.testContinueShoppingNavigation]
+10:19:26.910 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:26.910 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:26.936 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.CartPage   - Continuing shopping
+10:19:26.936 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='continue-shopping']
+10:19:26.990 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Checking visibility of: [data-test='inventory-container']
+10:19:26.993 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (86 ms)  testContinueShoppingNavigation
+10:19:26.994 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testContinueShoppingNavigation
+]]></system-out>
+  </testcase>
+  <testcase name="testRemoveItemFromCart" classname="com.yourcompany.framework.tests.CartTest" time="0.135">
+    <system-out><![CDATA[10:19:27.609 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testCheckoutOverviewLoads
+10:19:27.615 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:27.621 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:27.698 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:27.701 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:27.707 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:27.710 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testCompleteCheckoutShowsConfirmation' | browser=chromium | headless=true | slowMo=0ms
+10:19:28.059 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:28.089 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:28.089 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:28.089 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:28.103 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:28.113 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:28.136 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:28.216 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:28.232 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testRemoveItemFromCart
+10:19:28.232 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CartTest.testRemoveItemFromCart]
+10:19:28.256 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:28.281 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:28.281 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:28.320 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.yourcompany.framework.pages.CartPage   - Removing first item from cart
+10:19:28.364 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (134 ms)  testRemoveItemFromCart
+10:19:28.364 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testRemoveItemFromCart
+]]></system-out>
+  </testcase>
+  <testcase name="testBackHomeAfterOrder" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.215">
+    <system-out><![CDATA[10:19:21.504 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testAddItemToCart
+10:19:21.507 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:21.514 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:21.539 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutInfoPage     - Filling checkout info: John Doe 12345
+10:19:21.539 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'John' → [data-test='firstName']
+10:19:21.550 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'Doe' → [data-test='lastName']
+10:19:21.556 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:21.561 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling '12345' → [data-test='postalCode']
+10:19:21.567 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:21.570 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testCartIsEmptyByDefault' | browser=chromium | headless=true | slowMo=0ms
+10:19:21.571 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Clicking: [data-test='continue']
+10:19:21.627 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutOverviewPage - Finishing order
+10:19:21.627 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Clicking: [data-test='finish']
+10:19:21.670 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutCompletePage - Returning to home from order confirmation
+10:19:21.670 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutCompletePage - Clicking: [data-test='back-to-products']
+10:19:21.703 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Checking visibility of: [data-test='inventory-container']
+10:19:21.706 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (214 ms)  testBackHomeAfterOrder
+10:19:21.706 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testBackHomeAfterOrder
+]]></system-out>
+  </testcase>
+  <testcase name="testCancelOnCheckoutInfoReturnsToCart" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.082">
+    <system-out><![CDATA[10:19:22.993 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testCartIsEmptyByDefault
+10:19:22.997 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:23.003 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:23.036 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:23.051 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:23.061 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:23.064 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testCartItemPrice' | browser=chromium | headless=true | slowMo=0ms
+10:19:23.068 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:23.069 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:23.069 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:23.085 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:23.097 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:23.185 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:23.233 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:23.234 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:23.271 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:23.279 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testCancelOnCheckoutInfoReturnsToCart
+10:19:23.280 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testCancelOnCheckoutInfoReturnsToCart]
+10:19:23.280 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:23.280 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:23.317 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutInfoPage     - Cancelling checkout info step
+10:19:23.318 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Clicking: [data-test='cancel']
+10:19:23.350 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Checking visibility of: [data-test='title']
+10:19:23.353 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Getting text from: [data-test='title']
+10:19:23.356 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (79 ms)  testCancelOnCheckoutInfoReturnsToCart
+10:19:23.356 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testCancelOnCheckoutInfoReturnsToCart
+]]></system-out>
+  </testcase>
+  <testcase name="testCancelOnOverviewReturnsToHome" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.147">
+    <system-out><![CDATA[10:19:24.341 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testCartItemPrice
+10:19:24.345 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:24.350 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:24.380 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:24.395 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:24.398 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testCartShowsAddedItem' | browser=chromium | headless=true | slowMo=0ms
+10:19:24.414 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:24.441 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:24.441 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:24.441 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:24.454 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:24.465 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:24.544 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:24.582 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:24.582 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:24.619 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:24.627 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testCancelOnOverviewReturnsToHome
+10:19:24.628 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testCancelOnOverviewReturnsToHome]
+10:19:24.628 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:24.628 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:24.667 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutInfoPage     - Filling checkout info: John Doe 12345
+10:19:24.668 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'John' → [data-test='firstName']
+10:19:24.675 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'Doe' → [data-test='lastName']
+10:19:24.684 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling '12345' → [data-test='postalCode']
+10:19:24.691 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Clicking: [data-test='continue']
+10:19:24.735 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutOverviewPage - Cancelling checkout overview
+10:19:24.735 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Clicking: [data-test='cancel']
+10:19:24.769 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Checking visibility of: [data-test='inventory-container']
+10:19:24.772 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (146 ms)  testCancelOnOverviewReturnsToHome
+10:19:24.772 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testCancelOnOverviewReturnsToHome
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckoutInfoPageLoads" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.057">
+    <system-out><![CDATA[10:19:25.632 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testCartShowsAddedItem
+10:19:25.635 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:25.641 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:25.699 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:25.711 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:25.715 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testContinueShoppingNavigation' | browser=chromium | headless=true | slowMo=0ms
+10:19:25.903 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:25.930 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:25.930 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:25.930 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:25.943 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:25.952 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:26.023 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:26.066 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:26.066 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:26.103 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:26.109 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testCheckoutInfoPageLoads
+10:19:26.109 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testCheckoutInfoPageLoads]
+10:19:26.109 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:26.109 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:26.154 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Checking visibility of: [data-test='title']
+10:19:26.156 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Getting text from: [data-test='title']
+10:19:26.161 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (54 ms)  testCheckoutInfoPageLoads
+10:19:26.161 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testCheckoutInfoPageLoads
+]]></system-out>
+  </testcase>
+  <testcase name="testCheckoutOverviewLoads" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.13">
+    <system-out><![CDATA[10:19:26.994 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testContinueShoppingNavigation
+10:19:26.999 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:27.004 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:27.053 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:27.062 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:27.065 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testRemoveItemFromCart' | browser=chromium | headless=true | slowMo=0ms
+10:19:27.247 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:27.280 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:27.281 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:27.281 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:27.296 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:27.304 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:27.393 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:27.431 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:27.432 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:27.473 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:27.480 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testCheckoutOverviewLoads
+10:19:27.480 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testCheckoutOverviewLoads]
+10:19:27.480 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:27.480 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:27.523 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutInfoPage     - Filling checkout info: John Doe 12345
+10:19:27.523 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'John' → [data-test='firstName']
+10:19:27.533 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'Doe' → [data-test='lastName']
+10:19:27.541 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling '12345' → [data-test='postalCode']
+10:19:27.550 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Clicking: [data-test='continue']
+10:19:27.591 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Checking visibility of: [data-test='title']
+10:19:27.594 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:27.599 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Getting text from: [data-test='title']
+10:19:27.607 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (129 ms)  testCheckoutOverviewLoads
+10:19:27.607 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testCheckoutOverviewLoads
+]]></system-out>
+  </testcase>
+  <testcase name="testCompleteCheckoutShowsConfirmation" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.169">
+    <system-out><![CDATA[10:19:28.366 [TestNG-test-Chromium - Cart and Checkout Tests-1] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testRemoveItemFromCart
+10:19:28.369 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:28.373 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:28.435 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:28.443 [TestNG-test-Chromium - Cart and Checkout Tests-1] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:28.647 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:28.669 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:28.669 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:28.669 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:28.679 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:28.687 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:28.764 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:28.813 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:28.813 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:28.850 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:28.856 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testCompleteCheckoutShowsConfirmation
+10:19:28.856 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testCompleteCheckoutShowsConfirmation]
+10:19:28.856 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:28.856 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:28.903 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutInfoPage     - Filling checkout info: John Doe 12345
+10:19:28.904 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'John' → [data-test='firstName']
+10:19:28.912 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'Doe' → [data-test='lastName']
+10:19:28.919 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling '12345' → [data-test='postalCode']
+10:19:28.925 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Clicking: [data-test='continue']
+10:19:28.970 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutOverviewPage - Finishing order
+10:19:28.970 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Clicking: [data-test='finish']
+10:19:29.016 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutCompletePage - Checking visibility of: [data-test='complete-header']
+10:19:29.018 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutCompletePage - Waiting for element (30000ms): [data-test='complete-header']
+10:19:29.020 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutCompletePage - Getting text from: [data-test='complete-header']
+10:19:29.022 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (168 ms)  testCompleteCheckoutShowsConfirmation
+10:19:29.022 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testCompleteCheckoutShowsConfirmation
+]]></system-out>
+  </testcase>
+  <testcase name="testConfirmationImageVisible" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.149">
+    <system-out><![CDATA[10:19:29.024 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testCompleteCheckoutShowsConfirmation
+10:19:29.027 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:29.032 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:29.083 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:29.092 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:29.094 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testConfirmationImageVisible' | browser=chromium | headless=true | slowMo=0ms
+10:19:29.483 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:29.576 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:29.939 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:29.964 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:29.964 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:29.964 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:29.977 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:29.985 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:30.046 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:30.098 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:30.098 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:30.135 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:30.139 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testConfirmationImageVisible
+10:19:30.139 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testConfirmationImageVisible]
+10:19:30.139 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:30.139 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:30.184 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutInfoPage     - Filling checkout info: John Doe 12345
+10:19:30.184 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'John' → [data-test='firstName']
+10:19:30.189 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'Doe' → [data-test='lastName']
+10:19:30.196 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling '12345' → [data-test='postalCode']
+10:19:30.202 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Clicking: [data-test='continue']
+10:19:30.237 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutOverviewPage - Finishing order
+10:19:30.237 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Clicking: [data-test='finish']
+10:19:30.283 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutCompletePage - Checking visibility of: [data-test='pony-express']
+10:19:30.285 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (147 ms)  testConfirmationImageVisible
+10:19:30.285 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testConfirmationImageVisible
+]]></system-out>
+  </testcase>
+  <testcase name="testEmptyCheckoutInfoShowsError" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.084">
+    <system-out><![CDATA[10:19:30.287 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testConfirmationImageVisible
+10:19:30.289 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:30.293 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:30.346 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:30.367 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:30.370 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testEmptyCheckoutInfoShowsError' | browser=chromium | headless=true | slowMo=0ms
+10:19:30.769 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:30.853 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:31.333 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:31.358 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:31.358 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:31.358 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:31.368 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:31.375 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:31.445 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:31.496 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:31.496 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:31.538 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:31.544 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testEmptyCheckoutInfoShowsError
+10:19:31.544 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testEmptyCheckoutInfoShowsError]
+10:19:31.544 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:31.545 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:31.583 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Clicking: [data-test='continue']
+10:19:31.618 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Checking visibility of: [data-test='error']
+10:19:31.620 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Waiting for element (30000ms): [data-test='error']
+10:19:31.622 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Getting text from: [data-test='error']
+10:19:31.625 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (82 ms)  testEmptyCheckoutInfoShowsError
+10:19:31.625 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testEmptyCheckoutInfoShowsError
+]]></system-out>
+  </testcase>
+  <testcase name="testOrderTotalsAreDisplayed" classname="com.yourcompany.framework.tests.CheckoutTest" time="0.12">
+    <system-out><![CDATA[10:19:31.627 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ✔  PASSED  — testEmptyCheckoutInfoShowsError
+10:19:31.630 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Page closed
+10:19:31.630 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - BrowserContext closed
+10:19:31.680 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Browser closed
+10:19:31.688 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG com.yourcompany.framework.base.BaseTest  - Playwright closed
+10:19:31.690 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - ▶  Starting test 'testOrderTotalsAreDisplayed' | browser=chromium | headless=true | slowMo=0ms
+10:19:32.056 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  com.yourcompany.framework.base.BaseTest  - Browser launched: chromium
+10:19:32.137 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Navigating to: https://www.saucedemo.com
+10:19:32.535 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Waiting for element (30000ms): #user-name
+10:19:32.561 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Login page opened at: https://www.saucedemo.com
+10:19:32.561 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.LoginPage  - Logging in as 'standard_user'
+10:19:32.561 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'standard_user' → #user-name
+10:19:32.575 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Filling 'secret_sauce' → #password
+10:19:32.582 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.LoginPage  - Clicking: #login-button
+10:19:32.650 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Waiting for element (30000ms): [data-test='inventory-container']
+10:19:32.697 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.HomePage   - Navigating to shopping cart
+10:19:32.697 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.HomePage   - Clicking: [data-test='shopping-cart-link']
+10:19:32.737 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Waiting for element (30000ms): [data-test='title']
+10:19:32.743 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestStart → testOrderTotalsAreDisplayed
+10:19:32.743 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ▶  [CheckoutTest.testOrderTotalsAreDisplayed]
+10:19:32.743 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.yourcompany.framework.pages.CartPage   - Proceeding to checkout
+10:19:32.743 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.yourcompany.framework.pages.CartPage   - Clicking: [data-test='checkout']
+10:19:32.790 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.pages.CheckoutInfoPage     - Filling checkout info: Jane Smith 54321
+10:19:32.790 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'Jane' → [data-test='firstName']
+10:19:32.799 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling 'Smith' → [data-test='lastName']
+10:19:32.805 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Filling '54321' → [data-test='postalCode']
+10:19:32.812 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutInfoPage     - Clicking: [data-test='continue']
+10:19:32.852 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Getting text from: [data-test='subtotal-label']
+10:19:32.855 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Getting text from: [data-test='tax-label']
+10:19:32.857 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.pages.CheckoutOverviewPage - Getting text from: [data-test='total-label']
+10:19:32.858 [TestNG-test-Chromium - Cart and Checkout Tests-2] INFO  c.y.framework.listeners.TestNGListener   - ✔  PASSED  (118 ms)  testOrderTotalsAreDisplayed
+10:19:32.858 [TestNG-test-Chromium - Cart and Checkout Tests-2] DEBUG c.y.framework.listeners.AllureListener   - [Allure] onTestSuccess → testOrderTotalsAreDisplayed
+]]></system-out>
+  </testcase>
+</testsuite>

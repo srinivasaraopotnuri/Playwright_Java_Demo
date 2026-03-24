@@ -1,0 +1,155 @@
+<html>
+<head>
+<title>TestNG:  Chromium - Cart and Checkout Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Chromium - Cart and Checkout Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>15/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Mar 24 10:19:14 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>18 seconds (18508 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testEmptyCheckoutInfoShowsError()'><b>testEmptyCheckoutInfoShowsError</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Empty info form submission should show a validation error</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testConfirmationImageVisible()'><b>testConfirmationImageVisible</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Confirmation image should be visible after order placement</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CartTest.testRemoveItemFromCart()'><b>testRemoveItemFromCart</b><br>Test class: com.yourcompany.framework.tests.CartTest<br>Test method: Removing an item from the cart should empty it</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CartTest@7b66322e</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CartTest.testAddItemToCart()'><b>testAddItemToCart</b><br>Test class: com.yourcompany.framework.tests.CartTest<br>Test method: Adding an item should increment the cart badge</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CartTest@7b66322e</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testCancelOnCheckoutInfoReturnsToCart()'><b>testCancelOnCheckoutInfoReturnsToCart</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Cancel on Checkout Info should return to cart</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CartTest.testCartItemPrice()'><b>testCartItemPrice</b><br>Test class: com.yourcompany.framework.tests.CartTest<br>Test method: Cart should show item price</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CartTest@7b66322e</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testCompleteCheckoutShowsConfirmation()'><b>testCompleteCheckoutShowsConfirmation</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Completing checkout should show the order confirmation</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CartTest.testCartIsEmptyByDefault()'><b>testCartIsEmptyByDefault</b><br>Test class: com.yourcompany.framework.tests.CartTest<br>Test method: Cart should be empty before any item is added</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CartTest@7b66322e</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testBackHomeAfterOrder()'><b>testBackHomeAfterOrder</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Back Home button should return to products after order</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CartTest.testContinueShoppingNavigation()'><b>testContinueShoppingNavigation</b><br>Test class: com.yourcompany.framework.tests.CartTest<br>Test method: Continue Shopping should return to the products page</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CartTest@7b66322e</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testCheckoutInfoPageLoads()'><b>testCheckoutInfoPageLoads</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Checkout Info page should load after clicking Checkout</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CartTest.testCartShowsAddedItem()'><b>testCartShowsAddedItem</b><br>Test class: com.yourcompany.framework.tests.CartTest<br>Test method: Cart page should show the added item</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CartTest@7b66322e</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testCancelOnOverviewReturnsToHome()'><b>testCancelOnOverviewReturnsToHome</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Cancel on Overview should return to products page</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testCheckoutOverviewLoads()'><b>testCheckoutOverviewLoads</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Checkout Overview page should show order summary</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+<tr>
+<td title='com.yourcompany.framework.tests.CheckoutTest.testOrderTotalsAreDisplayed()'><b>testOrderTotalsAreDisplayed</b><br>Test class: com.yourcompany.framework.tests.CheckoutTest<br>Test method: Order total should include item subtotal and tax</td>
+<td></td>
+<td>0</td>
+<td>com.yourcompany.framework.tests.CheckoutTest@4317850d</td></tr>
+</table><p>
+</body>
+</html>

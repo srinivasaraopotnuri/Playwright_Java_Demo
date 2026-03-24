@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Cart_Checkout_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Cart-Checkout-Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Cart_Checkout_Suite" class="navigator-link ">
+                    <span>C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework\src\test\resources\testng-cart-checkout.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Cart_Checkout_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Cart_Checkout_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Cart_Checkout_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Cart_Checkout_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Cart_Checkout_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Cart_Checkout_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">15 methods,   15 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Cart_Checkout_Suite" class="hide-methods passed suite-Cart_Checkout_Suite"> (hide)</a> <!-- hide-methods passed suite-Cart_Checkout_Suite -->
+                      <a href="#" panel-name="suite-Cart_Checkout_Suite" class="show-methods passed suite-Cart_Checkout_Suite"> (show)</a> <!-- show-methods passed suite-Cart_Checkout_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Cart_Checkout_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CartTest" class="method navigator-link" hash-for-method="testAddItemToCart">testAddItemToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testBackHomeAfterOrder">testBackHomeAfterOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCancelOnCheckoutInfoReturnsToCart">testCancelOnCheckoutInfoReturnsToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCancelOnOverviewReturnsToHome">testCancelOnOverviewReturnsToHome</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CartTest" class="method navigator-link" hash-for-method="testCartIsEmptyByDefault">testCartIsEmptyByDefault</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CartTest" class="method navigator-link" hash-for-method="testCartItemPrice">testCartItemPrice</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CartTest" class="method navigator-link" hash-for-method="testCartShowsAddedItem">testCartShowsAddedItem</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCheckoutInfoPageLoads">testCheckoutInfoPageLoads</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCheckoutOverviewLoads">testCheckoutOverviewLoads</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testCompleteCheckoutShowsConfirmation">testCompleteCheckoutShowsConfirmation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testConfirmationImageVisible">testConfirmationImageVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CartTest" class="method navigator-link" hash-for-method="testContinueShoppingNavigation">testContinueShoppingNavigation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testEmptyCheckoutInfoShowsError">testEmptyCheckoutInfoShowsError</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CheckoutTest" class="method navigator-link" hash-for-method="testOrderTotalsAreDisplayed">testOrderTotalsAreDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Cart_Checkout_Suite" title="com.yourcompany.framework.tests.CartTest" class="method navigator-link" hash-for-method="testRemoveItemFromCart">testRemoveItemFromCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Cart_Checkout_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Cart_Checkout_Suite" class="panel Cart_Checkout_Suite">
+          <div class="suite-Cart_Checkout_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.yourcompany.framework.tests.CheckoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBackHomeAfterOrder">
+                  </a> <!-- testBackHomeAfterOrder -->
+                  <span class="method-name">testBackHomeAfterOrder</span>
+                  <em>
+(Back Home button should return to products after order)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCancelOnCheckoutInfoReturnsToCart">
+                  </a> <!-- testCancelOnCheckoutInfoReturnsToCart -->
+                  <span class="method-name">testCancelOnCheckoutInfoReturnsToCart</span>
+                  <em>
+(Cancel on Checkout Info should return to cart)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCancelOnOverviewReturnsToHome">
+                  </a> <!-- testCancelOnOverviewReturnsToHome -->
+                  <span class="method-name">testCancelOnOverviewReturnsToHome</span>
+                  <em>
+(Cancel on Overview should return to products page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutInfoPageLoads">
+                  </a> <!-- testCheckoutInfoPageLoads -->
+                  <span class="method-name">testCheckoutInfoPageLoads</span>
+                  <em>
+(Checkout Info page should load after clicking Checkout)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCheckoutOverviewLoads">
+                  </a> <!-- testCheckoutOverviewLoads -->
+                  <span class="method-name">testCheckoutOverviewLoads</span>
+                  <em>
+(Checkout Overview page should show order summary)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCompleteCheckoutShowsConfirmation">
+                  </a> <!-- testCompleteCheckoutShowsConfirmation -->
+                  <span class="method-name">testCompleteCheckoutShowsConfirmation</span>
+                  <em>
+(Completing checkout should show the order confirmation)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testConfirmationImageVisible">
+                  </a> <!-- testConfirmationImageVisible -->
+                  <span class="method-name">testConfirmationImageVisible</span>
+                  <em>
+(Confirmation image should be visible after order placement)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEmptyCheckoutInfoShowsError">
+                  </a> <!-- testEmptyCheckoutInfoShowsError -->
+                  <span class="method-name">testEmptyCheckoutInfoShowsError</span>
+                  <em>
+(Empty info form submission should show a validation error)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testOrderTotalsAreDisplayed">
+                  </a> <!-- testOrderTotalsAreDisplayed -->
+                  <span class="method-name">testOrderTotalsAreDisplayed</span>
+                  <em>
+(Order total should include item subtotal and tax)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Cart_Checkout_Suite-class-passed -->
+          <div class="suite-Cart_Checkout_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.yourcompany.framework.tests.CartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testAddItemToCart">
+                  </a> <!-- testAddItemToCart -->
+                  <span class="method-name">testAddItemToCart</span>
+                  <em>
+(Adding an item should increment the cart badge)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCartIsEmptyByDefault">
+                  </a> <!-- testCartIsEmptyByDefault -->
+                  <span class="method-name">testCartIsEmptyByDefault</span>
+                  <em>
+(Cart should be empty before any item is added)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCartItemPrice">
+                  </a> <!-- testCartItemPrice -->
+                  <span class="method-name">testCartItemPrice</span>
+                  <em>
+(Cart should show item price)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCartShowsAddedItem">
+                  </a> <!-- testCartShowsAddedItem -->
+                  <span class="method-name">testCartShowsAddedItem</span>
+                  <em>
+(Cart page should show the added item)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testContinueShoppingNavigation">
+                  </a> <!-- testContinueShoppingNavigation -->
+                  <span class="method-name">testContinueShoppingNavigation</span>
+                  <em>
+(Continue Shopping should return to the products page)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRemoveItemFromCart">
+                  </a> <!-- testRemoveItemFromCart -->
+                  <span class="method-name">testRemoveItemFromCart</span>
+                  <em>
+(Removing an item from the cart should empty it)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Cart_Checkout_Suite-class-passed -->
+        </div> <!-- panel Cart_Checkout_Suite -->
+        <div panel-name="test-xml-Cart_Checkout_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\vamc0\Srinivasarao\Playwright_Java_Demo_Framework\src\test\resources\testng-cart-checkout.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;2&quot; parallel=&quot;classes&quot; name=&quot;Cart-Checkout-Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.yourcompany.framework.listeners.AllureListener&quot;/&gt;
+    &lt;listener class-name=&quot;com.yourcompany.framework.listeners.TestNGListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;2&quot; parallel=&quot;classes&quot; name=&quot;Chromium - Cart and Checkout Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chromium&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.yourcompany.framework.tests.CartTest&quot;/&gt;
+      &lt;class name=&quot;com.yourcompany.framework.tests.CheckoutTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Chromium - Cart and Checkout Tests --&gt;
+&lt;/suite&gt; &lt;!-- Cart-Checkout-Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Cart_Checkout_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Cart-Checkout-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Chromium - Cart and Checkout Tests (2 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Cart_Checkout_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Cart-Checkout-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Cart_Checkout_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Cart-Checkout-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Cart_Checkout_Suite');
+function tableData_Cart_Checkout_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(15);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testBackHomeAfterOrder')
+data.setCell(0, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(0, 3, 214);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testCompleteCheckoutShowsConfirmation')
+data.setCell(1, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(1, 3, 168);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testConfirmationImageVisible')
+data.setCell(2, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(2, 3, 147);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testCancelOnOverviewReturnsToHome')
+data.setCell(3, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(3, 3, 146);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testRemoveItemFromCart')
+data.setCell(4, 2, 'com.yourcompany.framework.tests.CartTest')
+data.setCell(4, 3, 134);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testCheckoutOverviewLoads')
+data.setCell(5, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(5, 3, 129);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testOrderTotalsAreDisplayed')
+data.setCell(6, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(6, 3, 118);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testCartShowsAddedItem')
+data.setCell(7, 2, 'com.yourcompany.framework.tests.CartTest')
+data.setCell(7, 3, 90);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testContinueShoppingNavigation')
+data.setCell(8, 2, 'com.yourcompany.framework.tests.CartTest')
+data.setCell(8, 3, 86);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testEmptyCheckoutInfoShowsError')
+data.setCell(9, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(9, 3, 82);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testCartItemPrice')
+data.setCell(10, 2, 'com.yourcompany.framework.tests.CartTest')
+data.setCell(10, 3, 82);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testAddItemToCart')
+data.setCell(11, 2, 'com.yourcompany.framework.tests.CartTest')
+data.setCell(11, 3, 81);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testCancelOnCheckoutInfoReturnsToCart')
+data.setCell(12, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(12, 3, 79);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'testCheckoutInfoPageLoads')
+data.setCell(13, 2, 'com.yourcompany.framework.tests.CheckoutTest')
+data.setCell(13, 3, 54);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'testCartIsEmptyByDefault')
+data.setCell(14, 2, 'com.yourcompany.framework.tests.CartTest')
+data.setCell(14, 3, 39);
+window.suiteTableData['Cart_Checkout_Suite']= { tableData: data, tableDiv: 'times-div-Cart_Checkout_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 seconds</span>
+              <div id="times-div-Cart_Checkout_Suite">
+              </div> <!-- times-div-Cart_Checkout_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Cart_Checkout_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Cart-Checkout-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Cart_Checkout_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Cart_Checkout_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CartTest.testAddItemToCart(), org.testng.TestRunner@4f8d...)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testBackHomeAfterOrder(), org.testng.TestRu...)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndGoToHome</span>
+                <span class="method-start">6296 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">6296 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testAddItemToCart</span>
+                <span class="method-start">6932 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testBackHomeAfterOrder</span>
+                <span class="method-start">7012 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testAddItemToCart status=SUCCESS method=CartTest.testAddItemToCart()[pri:0, instanc...)</span>
+                <span class="method-start">7023 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CartTest.testCartIsEmptyByDefault(), org.testng.TestRunn...)</span>
+                <span class="method-start">7089 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testBackHomeAfterOrder status=SUCCESS method=CheckoutTest.testBackHomeAfterOrder()[...)</span>
+                <span class="method-start">7228 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testCancelOnCheckoutInfoReturnsToCart(), or...)</span>
+                <span class="method-start">7326 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndGoToHome</span>
+                <span class="method-start">7647 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">7909 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCartIsEmptyByDefault</span>
+                <span class="method-start">8471 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCartIsEmptyByDefault status=SUCCESS method=CartTest.testCartIsEmptyByDefault()[...)</span>
+                <span class="method-start">8513 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CartTest.testCartItemPrice(), org.testng.TestRunner@4f8d...)</span>
+                <span class="method-start">8584 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCancelOnCheckoutInfoReturnsToCart</span>
+                <span class="method-start">8797 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCancelOnCheckoutInfoReturnsToCart status=SUCCESS method=CheckoutTest.testCancel...)</span>
+                <span class="method-start">8878 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testCancelOnOverviewReturnsToHome(), org.te...)</span>
+                <span class="method-start">8953 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndGoToHome</span>
+                <span class="method-start">9214 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">9528 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCartItemPrice</span>
+                <span class="method-start">9777 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCartItemPrice status=SUCCESS method=CartTest.testCartItemPrice()[pri:0, instanc...)</span>
+                <span class="method-start">9861 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CartTest.testCartShowsAddedItem(), org.testng.TestRunner...)</span>
+                <span class="method-start">9917 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCancelOnOverviewReturnsToHome</span>
+                <span class="method-start">10145 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCancelOnOverviewReturnsToHome status=SUCCESS method=CheckoutTest.testCancelOnOv...)</span>
+                <span class="method-start">10293 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testCheckoutInfoPageLoads(), org.testng.Tes...)</span>
+                <span class="method-start">10371 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndGoToHome</span>
+                <span class="method-start">10499 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">10992 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCartShowsAddedItem</span>
+                <span class="method-start">11060 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCartShowsAddedItem status=SUCCESS method=CartTest.testCartShowsAddedItem()[pri:...)</span>
+                <span class="method-start">11152 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CartTest.testContinueShoppingNavigation(), org.testng.Te...)</span>
+                <span class="method-start">11234 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCheckoutInfoPageLoads</span>
+                <span class="method-start">11627 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCheckoutInfoPageLoads status=SUCCESS method=CheckoutTest.testCheckoutInfoPageLo...)</span>
+                <span class="method-start">11685 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testCheckoutOverviewLoads(), org.testng.Tes...)</span>
+                <span class="method-start">11796 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndGoToHome</span>
+                <span class="method-start">11835 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">12355 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testContinueShoppingNavigation</span>
+                <span class="method-start">12427 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testContinueShoppingNavigation status=SUCCESS method=CartTest.testContinueShoppingN...)</span>
+                <span class="method-start">12514 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CartTest.testRemoveItemFromCart(), org.testng.TestRunner...)</span>
+                <span class="method-start">12585 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCheckoutOverviewLoads</span>
+                <span class="method-start">12998 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCheckoutOverviewLoads status=SUCCESS method=CheckoutTest.testCheckoutOverviewLo...)</span>
+                <span class="method-start">13129 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndGoToHome</span>
+                <span class="method-start">13220 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testCompleteCheckoutShowsConfirmation(), or...)</span>
+                <span class="method-start">13230 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testRemoveItemFromCart</span>
+                <span class="method-start">13750 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">13775 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRemoveItemFromCart status=SUCCESS method=CartTest.testRemoveItemFromCart()[pri:...)</span>
+                <span class="method-start">13886 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.yourcompany.framework.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">testCompleteCheckoutShowsConfirmation</span>
+                <span class="method-start">14374 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCompleteCheckoutShowsConfirmation status=SUCCESS method=CheckoutTest.testComple...)</span>
+                <span class="method-start">14544 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testConfirmationImageVisible(), org.testng....)</span>
+                <span class="method-start">14614 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">15095 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testConfirmationImageVisible</span>
+                <span class="method-start">15658 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testConfirmationImageVisible status=SUCCESS method=CheckoutTest.testConfirmationIma...)</span>
+                <span class="method-start">15806 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testEmptyCheckoutInfoShowsError(), org.test...)</span>
+                <span class="method-start">15888 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">16373 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testEmptyCheckoutInfoShowsError</span>
+                <span class="method-start">17063 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testEmptyCheckoutInfoShowsError status=SUCCESS method=CheckoutTest.testEmptyCheckou...)</span>
+                <span class="method-start">17147 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.yourcompany.framework.tests.CheckoutTest.testOrderTotalsAreDisplayed(), org.testng.T...)</span>
+                <span class="method-start">17210 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginAndAddItemToCart</span>
+                <span class="method-start">17657 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testOrderTotalsAreDisplayed</span>
+                <span class="method-start">18260 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testOrderTotalsAreDisplayed status=SUCCESS method=CheckoutTest.testOrderTotalsAreDi...)</span>
+                <span class="method-start">18381 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,0 +1,7 @@
+com\yourcompany\framework\listeners\TestNGListener.class
+com\yourcompany\framework\tests\CartTest.class
+com\yourcompany\framework\tests\LoginTest.class
+com\yourcompany\framework\tests\CheckoutTest.class
+com\yourcompany\framework\tests\HomeTest.class
+com\yourcompany\framework\base\BaseTest.class
+com\yourcompany\framework\listeners\AllureListener.class

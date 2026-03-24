@@ -1,5 +1,4 @@
 # Maven
-target/
 *.class
 *.jar
 *.war
