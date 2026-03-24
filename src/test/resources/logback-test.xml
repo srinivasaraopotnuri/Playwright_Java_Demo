@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Logback configuration for the test scope.
+  Logs are written to both the console and a rolling log file under target/logs/.
+-->
+<configuration>
+
+    <!-- ── Console Appender ────────────────────────────────────────────── -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %-40logger{40} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- ── Rolling File Appender ───────────────────────────────────────── -->
+    <!--
+        Writes to target/logs/test-run.log.
+        Rolls daily and when the file exceeds 10 MB.
+        Keeps the last 7 days of logs.
+    -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>target/logs/test-run.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>target/logs/test-run.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>7</maxHistory>
+            <totalSizeCap>100MB</totalSizeCap>
+        </rollingPolicy>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %-50logger{50} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- ── Framework logger (DEBUG) ────────────────────────────────────── -->
+    <!--
+        Set the framework's own packages to DEBUG so page actions, waits,
+        and browser events are visible. Leave third-party libraries at WARN
+        to avoid noise.
+    -->
+    <logger name="com.yourcompany.framework" level="DEBUG" additivity="false">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="FILE"/>
+    </logger>
+
+    <!-- ── Root logger (INFO) ──────────────────────────────────────────── -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="FILE"/>
+    </root>
+
+    <!-- Suppress noisy third-party libraries -->
+    <logger name="com.microsoft.playwright" level="WARN"/>
+    <logger name="org.testng"               level="WARN"/>
+
+</configuration>

@@ -1,0 +1,24 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Allure
+allure-report/
+allure-results/
+.allure/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.DS_Store
+
+# Logs
+*.log
+
+# Playwright
+test-results/
+playwright-report/

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Cart-Checkout-Suite" parallel="classes" thread-count="2" verbose="1">
+
+    <listeners>
+        <listener class-name="com.yourcompany.framework.listeners.AllureListener"/>
+        <listener class-name="com.yourcompany.framework.listeners.TestNGListener"/>
+    </listeners>
+
+    <test name="Chromium - Cart and Checkout Tests">
+        <parameter name="browser" value="chromium"/>
+        <classes>
+            <class name="com.yourcompany.framework.tests.CartTest"/>
+            <class name="com.yourcompany.framework.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>
